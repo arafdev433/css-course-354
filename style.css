@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+.lorem {
+    width: 300px;
+    height: 300px;
+    float: left;
+    background: linear-gradient( black, white, blue);
+    background: linear-gradient(to top right, black, white, blue);
+    background: linear-gradient(to top right, black, white, blue);
+    background: linear-gradient(to bottom right, black, white, blue);
+    background: linear-gradient(30deg, black, white, blue);
+    background: linear-gradient(-30deg, black, white, blue);
+    background: linear-gradient(-30deg, black 30%, white 80%, blue 100%);
+}
+
+.btn {
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(ellipse farthest-side at top right, white, skyblue, black);
+    /* background: red; */
+    float: left;
+}
+.mal {
+    width: 300px;
+    height: 300px;
+    background: conic-gradient(from 90deg at center, blue, green, yellow);
+    float: left;
+}
+
+section {
+    width: 200px;
+    height: 200px;
+    background:blue;
+    float: left;
+}
+section > div {
+    border: 2px solid red;
+}
